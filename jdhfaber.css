@@ -1,0 +1,67 @@
+.boss-card--package{
+ background: linear-gradient(180deg, rgb(194 147 252 / 6%) 0%, rgb(62 10 100 / 65%) 100%), #000000;
+  border:1px solid rgba(160,110,255,0.45);
+  border-radius:14px;
+   box-shadow:
+    0 0 18px rgba(170,120,255,0.55),
+    0 28px 65px rgba(0,0,0,0.85),
+    inset 0 0 0 1px rgba(200,150,255,0.35);
+  filter:brightness(1.1);
+  text-align:center;
+  transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.boss-card--package:hover{
+  transform:translateY(-6px);
+  box-shadow:
+    0 0 18px rgba(170,120,255,0.55),
+    0 28px 65px rgba(0,0,0,0.85),
+    inset 0 0 0 1px rgba(200,150,255,0.35);
+  filter:brightness(1.1);
+}
+
+.boss-card--package .boss-card__header{
+  border-bottom:none;
+  padding-bottom:0;
+}
+
+.boss-card--package .boss-card__name{
+  font-size:26px;
+  font-weight:800;
+  letter-spacing:0.5px;
+  color:#f7d9fb;
+}
+
+.boss-card--package .boss-card__name img{
+  display:block;
+  margin:0 auto 10px;
+  width:200px;
+}
+
+.package-price{
+  margin:14px 0 6px;
+  font-size:18px;
+  font-weight:700;
+  color:#ffd166;
+}
+
+.package-warning{
+  margin-bottom:12px;
+  font-size:13px;
+  color:#f97316;
+  font-weight:600;
+}
+
+.package-list{
+  margin-top:10px;
+  padding:14px 16px;
+  border-radius:10px;
+  background:rgba(0,0,0,0.45);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.package-list p{
+  margin:6px 0;
+      font-size: 17px;
+    text-align: center;
+}
